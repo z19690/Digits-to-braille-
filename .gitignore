@@ -1,1 +1,4 @@
 git status
+venv/
+.DS_Store
+.gradio/
